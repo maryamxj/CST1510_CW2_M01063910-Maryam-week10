@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+# Virtual environment
+venv/
+env/
+# Streamlit secrets (NEVER commit this!)
+.streamlit/secrets.toml
