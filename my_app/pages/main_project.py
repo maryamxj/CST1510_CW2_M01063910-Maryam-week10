@@ -1,12 +1,19 @@
 import streamlit as st
 from openai import OpenAI
 
+# 🔒 Protect this page
+if "logged_in" not in st.session_state or not st.session_state.logged_in:
+    st.error("You must be logged in to view this page.")
+    if st.button("Go to Login Page"):
+        st.switch_page("Home.py")
+    st.stop()
+    
 # Initialize OpenAI client
 client = OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
 
 # Page configuration
 st.set_page_config(
-    page_title="ChatGPT Assistant",
+    page_title="ChatGPT - OpenAI API",
     page_icon="💬",
     layout="wide"
 )

@@ -1,0 +1,11 @@
+ticket_id,priority,status,category,subject,description,created_date,resolved_date,assigned_to
+TCK-1091,High,Open,Network,Internet Down,Office internet outage,2024-01-10,,alice
+TCK-1092,Medium,In Progress,Hardware,Printer Issue,Printer not responding,2024-01-11,,bob
+TCK-1093,Low,Closed,Software,App Crash,Software crashes on login,2024-01-12,2024-01-14,charlie
+TCK-1094,High,Open,Security,Account Locked,User account repeatedly locked,2024-02-01,,david
+TCK-1095,Critical,Resolved,Network,Server Down,Main server offline,2024-02-05,2024-02-06,alice
+TCK-1096,Medium,Open,Hardware,Mouse Not Working,Mouse sensor failure,2024-02-10,,bob
+TCK-1097,Low,Closed,Software,Update Request,User requested latest update,2024-02-12,2024-02-13,charlie
+TCK-1098,High,In Progress,Security,Phishing Incident,User received suspicious email,2024-02-15,,david
+TCK-1099,Medium,Resolved,Network,Slow Internet,Low bandwidth detected,2024-02-20,2024-02-21,bob
+TCK-1100,Low,Open,Hardware,Keyboard Issue,Keys not responding,2024-03-01,,alice

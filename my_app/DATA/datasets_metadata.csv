@@ -1,0 +1,11 @@
+dataset_name,category,source,last_updated,record_count,file_size_mb
+ThreatLogs2024,Threat Intelligence,Firewall,2024-02-10,15000,12.5
+EmailSpamDataset,Threat Intelligence,Mail Server,2024-01-22,8000,5.2
+NetworkTrafficJan,Network Logs,Router,2024-01-31,20000,18.1
+BreachReports,Compliance,Security Team,2024-02-15,1200,3.6
+LoginAttempts,Access Logs,Auth System,2024-03-01,50000,22.0
+VPNUsage2024,Network Logs,VPN Server,2024-02-27,23000,10.4
+ApplicationErrors,App Logs,Web App,2024-03-03,3400,4.8
+EndpointScans,Threat Intelligence,Antivirus,2024-02-14,7600,6.2
+UserActivityFeb,Access Logs,Active Directory,2024-03-05,41000,19.7
+TrafficSummary2024,Network Logs,Firewall,2024-02-20,17000,9.1
